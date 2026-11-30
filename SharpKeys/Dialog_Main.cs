@@ -437,7 +437,7 @@ namespace SharpKeys
             this.MinimumSize = new System.Drawing.Size(1156, 838);
             this.Name = "Dialog_Main";
             this.Text = "SharpKeys";
-            this.Closing += new System.ComponentModel.CancelEventHandler(this.Dialog_Main_Closing);
+            this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Dialog_Main_Closing);
             this.Load += new System.EventHandler(this.Dialog_Main_Load);
             this.Paint += new System.Windows.Forms.PaintEventHandler(this.Dialog_Main_Paint);
             this.Resize += new System.EventHandler(this.Dialog_Main_Resize);
@@ -996,7 +996,7 @@ namespace SharpKeys
             m_hashKeys.Add("00_7A", "Unknown: 0x007A");
             m_hashKeys.Add("00_7B", "Special: Muhenkan");
             m_hashKeys.Add("00_7C", "Unknown: 0x007C");
-            m_hashKeys.Add("00_7D", "Special: ¥ -");
+            m_hashKeys.Add("00_7D", "Special: ? -");
             m_hashKeys.Add("00_7E", "Unknown: 0x007E");
             m_hashKeys.Add("00_7F", "Unknown: 0x007F");
 
@@ -1072,7 +1072,7 @@ namespace SharpKeys
             m_hashKeys.Add("E0_42", "F-Lock: Fwd");
             m_hashKeys.Add("E0_43", "F-Lock: Send");
             m_hashKeys.Add("E0_44", "Unknown: 0xE044");
-            m_hashKeys.Add("E0_45", "Special: €");
+            m_hashKeys.Add("E0_45", "Special: ?");
             m_hashKeys.Add("E0_46", "Special: Break");
             m_hashKeys.Add("E0_47", "Special: Home");
             m_hashKeys.Add("E0_48", "Arrow: Up");
@@ -1199,7 +1199,7 @@ namespace SharpKeys
             Cursor = Cursors.Default;
         }
 
-        private void Dialog_Main_Closing(object sender, CancelEventArgs e)
+        private void Dialog_Main_Closing(object sender, FormClosingEventArgs e)
         {
             // if anything has been added, edit'd or delete'd, ask if a save to the registry should be performed
             if (m_bDirty)

@@ -42,7 +42,7 @@ namespace SharpKeys
             Application.AddMessageFilter(this);
         }
 
-        private void Dialog_KeyPress_Closing(object sender, System.ComponentModel.CancelEventArgs e)
+        private void Dialog_KeyPress_Closing(object sender, FormClosingEventArgs e)
         {
             // required to remove the message hook for this dialog
             Application.RemoveMessageFilter(this);
@@ -192,7 +192,7 @@ namespace SharpKeys
             this.ShowInTaskbar = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Type Key";
-            this.Closing += new System.ComponentModel.CancelEventHandler(this.Dialog_KeyPress_Closing);
+            this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Dialog_KeyPress_Closing);
             this.Paint += new System.Windows.Forms.PaintEventHandler(this.Dialog_KeyPress_Paint);
             this.Resize += new System.EventHandler(this.Dialog_KeyPress_Resize);
             this.mainPanel.ResumeLayout(false);
