@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.Collections;
@@ -18,7 +18,7 @@ namespace SharpKeys
 
         // data handlers
         internal string m_strSelected = "";
-        const string DISABLED_KEY = "Key is disabled\n(00_00)";
+        const string DISABLED_KEY = "此键已禁用\n(00_00)";
         private Panel mainPanel;
         private Button btnOK;
         private Button btnCancel;
@@ -131,7 +131,7 @@ namespace SharpKeys
             this.btnOK.Size = new System.Drawing.Size(138, 42);
             this.btnOK.TabIndex = 14;
             this.btnOK.TabStop = false;
-            this.btnOK.Text = "OK";
+            this.btnOK.Text = "确定";
             this.btnOK.UseVisualStyleBackColor = false;
             this.btnOK.Click += new System.EventHandler(this.btnOK_Click);
             // 
@@ -146,7 +146,7 @@ namespace SharpKeys
             this.btnCancel.Size = new System.Drawing.Size(138, 42);
             this.btnCancel.TabIndex = 15;
             this.btnCancel.TabStop = false;
-            this.btnCancel.Text = "Cancel";
+            this.btnCancel.Text = "取消";
             this.btnCancel.UseVisualStyleBackColor = false;
             this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
             // 
@@ -159,7 +159,7 @@ namespace SharpKeys
             this.lblKey.Name = "lblKey";
             this.lblKey.Size = new System.Drawing.Size(548, 109);
             this.lblKey.TabIndex = 13;
-            this.lblKey.Text = "(press a key)";
+            this.lblKey.Text = "（请按下按键）";
             this.lblKey.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // label1
@@ -171,7 +171,7 @@ namespace SharpKeys
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(298, 25);
             this.label1.TabIndex = 12;
-            this.label1.Text = "Press a button on your keyboard.";
+            this.label1.Text = "请在键盘上按下任意按键。";
             // 
             // Dialog_KeyPress
             // 
@@ -191,7 +191,7 @@ namespace SharpKeys
             this.Name = "Dialog_KeyPress";
             this.ShowInTaskbar = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "Type Key";
+            this.Text = "按键输入";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Dialog_KeyPress_Closing);
             this.Paint += new System.Windows.Forms.PaintEventHandler(this.Dialog_KeyPress_Paint);
             this.Resize += new System.EventHandler(this.Dialog_KeyPress_Resize);
@@ -206,7 +206,7 @@ namespace SharpKeys
         {
             // set up UI label
             if (lblPressed.Text.Length == 0)
-                lblPressed.Text = "You pressed: ";
+                lblPressed.Text = "您按下的键：";
 
             nCode = nCode >> 16;
 
@@ -242,7 +242,7 @@ namespace SharpKeys
             }
             else
             {
-                strShow = "Scan code: " + strCode;
+                strShow = "扫描码：" + strCode;
             }
             lblKey.Text = strShow;
 

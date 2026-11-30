@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.Collections;
@@ -97,7 +97,7 @@ namespace SharpKeys
             this.btnFrom.Name = "btnFrom";
             this.btnFrom.Size = new System.Drawing.Size(138, 42);
             this.btnFrom.TabIndex = 1;
-            this.btnFrom.Text = "Type &Key";
+            this.btnFrom.Text = "按键(&K)";
             this.btnFrom.UseVisualStyleBackColor = false;
             this.btnFrom.Click += new System.EventHandler(this.btnFrom_Click);
             // 
@@ -110,7 +110,7 @@ namespace SharpKeys
             this.btnTo.Name = "btnTo";
             this.btnTo.Size = new System.Drawing.Size(138, 42);
             this.btnTo.TabIndex = 0;
-            this.btnTo.Text = "Type K&ey";
+            this.btnTo.Text = "按键(&E)";
             this.btnTo.UseVisualStyleBackColor = false;
             this.btnTo.Click += new System.EventHandler(this.btnTo_Click);
             // 
@@ -135,7 +135,7 @@ namespace SharpKeys
             this.btnOK.Name = "btnOK";
             this.btnOK.Size = new System.Drawing.Size(138, 42);
             this.btnOK.TabIndex = 2;
-            this.btnOK.Text = "OK";
+            this.btnOK.Text = "确定";
             this.btnOK.UseVisualStyleBackColor = false;
             // 
             // groupBox2
@@ -149,7 +149,7 @@ namespace SharpKeys
             this.groupBox2.Size = new System.Drawing.Size(460, 641);
             this.groupBox2.TabIndex = 1;
             this.groupBox2.TabStop = false;
-            this.groupBox2.Text = "&To this key:";
+            this.groupBox2.Text = "到此键(&T):";
             // 
             // groupBox1
             // 
@@ -162,7 +162,7 @@ namespace SharpKeys
             this.groupBox1.Size = new System.Drawing.Size(460, 641);
             this.groupBox1.TabIndex = 0;
             this.groupBox1.TabStop = false;
-            this.groupBox1.Text = "&Map this key:";
+            this.groupBox1.Text = "映射此键(&M):";
             // 
             // mainPanel
             // 
@@ -192,7 +192,7 @@ namespace SharpKeys
             this.btnCancel.Name = "btnCancel";
             this.btnCancel.Size = new System.Drawing.Size(138, 42);
             this.btnCancel.TabIndex = 3;
-            this.btnCancel.Text = "Cancel";
+            this.btnCancel.Text = "取消";
             this.btnCancel.UseVisualStyleBackColor = false;
             // 
             // Dialog_KeyItem
@@ -235,7 +235,7 @@ namespace SharpKeys
                 else
                 {
                     // probably an international keyboard code
-                    MessageBox.Show("You've entered a key that SharpKeys doesn't know about.\n\nPlease check the SharpKeys website for an updated release", "SharpKeys");
+                    MessageBox.Show("您输入的按键 SharpKeys 无法识别。\n\n请访问 SharpKeys 网站查看是否有更新版本", "SharpKeys");
                 }
             }
         }
@@ -252,7 +252,7 @@ namespace SharpKeys
                 else
                 {
                     // probably an international keyboard code
-                    MessageBox.Show("You've entered a key that SharpKeys doesn't know about.\n\nPlease check the SharpKeys website for an updated release", "SharpKeys");
+                    MessageBox.Show("您输入的按键 SharpKeys 无法识别。\n\n请访问 SharpKeys 网站查看是否有更新版本", "SharpKeys");
                 }
             }
         }
